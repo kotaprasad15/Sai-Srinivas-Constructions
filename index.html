@@ -1,0 +1,589 @@
+<!doctype html>
+<html lang="en-IN">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <title>Sai Srinivas Constructions | Civil, electrical and mechanical works in Visakhapatnam</title>
+    <meta
+      name="description"
+      content="Sai Srinivas Constructions, run by Kota Srinivasa Rao: civil, electrical and mechanical works in Visakhapatnam, Andhra Pradesh. Formerly with ESSAR and an enlisted contractor with the Military Engineer Services (MES)."
+    />
+    <meta name="theme-color" content="#ebedea" />
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="Sai Srinivas Constructions, Visakhapatnam" />
+    <meta property="og:description" content="Civil, electrical and mechanical works in Visakhapatnam, from the first drawing to the finished building." />
+    <!-- Replace with the full address (https://your-domain/assets/og-image.jpg) once the site has a domain -->
+    <meta property="og:image" content="assets/og-image.jpg" />
+    <link rel="icon" href="data:," />
+
+    <link rel="preload" href="fonts/anek-latin-variable.woff2" as="font" type="font/woff2" crossorigin />
+    <link rel="preload" href="fonts/source-serif-4-variable.woff2" as="font" type="font/woff2" crossorigin />
+    <link rel="stylesheet" href="css/styles.css" />
+
+    <script>
+      // Decide early whether the scroll animation can run, so the page never jumps between layouts.
+      (function () {
+        var d = document.documentElement;
+        d.classList.add('js');
+        var reduce = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+        var gl = false;
+        try {
+          var c = document.createElement('canvas');
+          gl = !!(window.WebGLRenderingContext && (c.getContext('webgl2') || c.getContext('webgl')));
+        } catch (e) {}
+        if (!reduce && gl) d.classList.add('scrolly');
+        // If the page script could not run (for example index.html opened straight from a folder),
+        // show the still pictures instead of an empty animation frame.
+        window.addEventListener('load', function () {
+          if (!window.__siteReady) d.classList.remove('scrolly');
+        });
+      })();
+    </script>
+    <script type="importmap">
+      {
+        "imports": {
+          "three": "./vendor/three/three.module.min.js",
+          "three/addons/": "./vendor/three/addons/"
+        }
+      }
+    </script>
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "GeneralContractor",
+        "name": "Sai Srinivas Constructions",
+        "founder": { "@type": "Person", "name": "Kota Srinivasa Rao" },
+        "telephone": "+91-7337005866",
+        "email": "kotasri07@gmail.com",
+        "address": {
+          "@type": "PostalAddress",
+          "addressLocality": "Visakhapatnam",
+          "addressRegion": "Andhra Pradesh",
+          "addressCountry": "IN"
+        },
+        "areaServed": "Visakhapatnam",
+        "knowsAbout": ["Civil works", "Electrical works", "Mechanical works"]
+      }
+    </script>
+  </head>
+  <body>
+    <svg class="sprite" aria-hidden="true" focusable="false">
+      <!-- Phosphor Icons (MIT), regular weight -->
+      <symbol id="i-phone" viewBox="0 0 256 256">
+        <path
+          fill="currentColor"
+          d="M222.37,158.46l-47.11-21.11-.13-.06a16,16,0,0,0-15.17,1.4,8.12,8.12,0,0,0-.75.56L134.87,160c-15.42-7.49-31.34-23.29-38.83-38.51l20.78-24.71c.2-.25.39-.5.57-.77a16,16,0,0,0,1.32-15.06l0-.12L97.54,33.64a16,16,0,0,0-16.62-9.52A56.26,56.26,0,0,0,32,80c0,79.4,64.6,144,144,144a56.26,56.26,0,0,0,55.88-48.92A16,16,0,0,0,222.37,158.46ZM176,208A128.14,128.14,0,0,1,48,80,40.2,40.2,0,0,1,82.87,40a.61.61,0,0,0,0,.12l21,47L83.2,111.86a6.13,6.13,0,0,0-.57.77,16,16,0,0,0-1,15.7c9.06,18.53,27.73,37.06,46.46,46.11a16,16,0,0,0,15.75-1.14,8.44,8.44,0,0,0,.74-.56L168.89,152l47,21.05h0s.08,0,.11,0A40.21,40.21,0,0,1,176,208Z"
+        />
+      </symbol>
+      <symbol id="i-whatsapp" viewBox="0 0 256 256">
+        <path
+          fill="currentColor"
+          d="M187.58,144.84l-32-16a8,8,0,0,0-8,.5l-14.69,9.8a40.55,40.55,0,0,1-16-16l9.8-14.69a8,8,0,0,0,.5-8l-16-32A8,8,0,0,0,104,64a40,40,0,0,0-40,40,88.1,88.1,0,0,0,88,88,40,40,0,0,0,40-40A8,8,0,0,0,187.58,144.84ZM152,176a72.08,72.08,0,0,1-72-72A24,24,0,0,1,99.29,80.46l11.48,23L101,118a8,8,0,0,0-.73,7.51,56.47,56.47,0,0,0,30.15,30.15A8,8,0,0,0,138,155l14.61-9.74,23,11.48A24,24,0,0,1,152,176ZM128,24A104,104,0,0,0,36.18,176.88L24.83,210.93a16,16,0,0,0,20.24,20.24l34.05-11.35A104,104,0,1,0,128,24Zm0,192a87.87,87.87,0,0,1-44.06-11.81,8,8,0,0,0-6.54-.67L40,216,52.47,178.6a8,8,0,0,0-.66-6.54A88,88,0,1,1,128,216Z"
+        />
+      </symbol>
+      <symbol id="i-mail" viewBox="0 0 256 256">
+        <path
+          fill="currentColor"
+          d="M224,48H32a8,8,0,0,0-8,8V192a16,16,0,0,0,16,16H216a16,16,0,0,0,16-16V56A8,8,0,0,0,224,48ZM203.43,64,128,133.15,52.57,64ZM216,192H40V74.19l82.59,75.71a8,8,0,0,0,10.82,0L216,74.19V192Z"
+        />
+      </symbol>
+      <symbol id="i-pin" viewBox="0 0 256 256">
+        <path
+          fill="currentColor"
+          d="M128,64a40,40,0,1,0,40,40A40,40,0,0,0,128,64Zm0,64a24,24,0,1,1,24-24A24,24,0,0,1,128,128Zm0-112a88.1,88.1,0,0,0-88,88c0,31.4,14.51,64.68,42,96.25a254.19,254.19,0,0,0,41.45,38.3,8,8,0,0,0,9.18,0A254.19,254.19,0,0,0,174,200.25c27.45-31.57,42-64.85,42-96.25A88.1,88.1,0,0,0,128,16Zm0,206c-16.53-13-72-60.75-72-118a72,72,0,0,1,144,0C200,161.23,144.53,209,128,222Z"
+        />
+      </symbol>
+      <symbol id="i-close" viewBox="0 0 256 256">
+        <path
+          fill="currentColor"
+          d="M205.66,194.34a8,8,0,0,1-11.32,11.32L128,139.31,61.66,205.66a8,8,0,0,1-11.32-11.32L116.69,128,50.34,61.66A8,8,0,0,1,61.66,50.34L128,116.69l66.34-66.35a8,8,0,0,1,11.32,11.32L139.31,128Z"
+        />
+      </symbol>
+      <symbol id="i-left" viewBox="0 0 256 256">
+        <path fill="currentColor" d="M165.66,202.34a8,8,0,0,1-11.32,11.32l-80-80a8,8,0,0,1,0-11.32l80-80a8,8,0,0,1,11.32,11.32L91.31,128Z" />
+      </symbol>
+      <symbol id="i-right" viewBox="0 0 256 256">
+        <path fill="currentColor" d="M181.66,133.66l-80,80a8,8,0,0,1-11.32-11.32L164.69,128,90.34,53.66a8,8,0,0,1,11.32-11.32l80,80A8,8,0,0,1,181.66,133.66Z" />
+      </symbol>
+      <symbol id="i-down" viewBox="0 0 256 256">
+        <path
+          fill="currentColor"
+          d="M205.66,149.66l-72,72a8,8,0,0,1-11.32,0l-72-72a8,8,0,0,1,11.32-11.32L120,196.69V40a8,8,0,0,1,16,0V196.69l58.34-58.35a8,8,0,0,1,11.32,11.32Z"
+        />
+      </symbol>
+      <symbol id="i-menu" viewBox="0 0 256 256">
+        <path
+          fill="currentColor"
+          d="M224,128a8,8,0,0,1-8,8H40a8,8,0,0,1,0-16H216A8,8,0,0,1,224,128ZM40,72H216a8,8,0,0,0,0-16H40a8,8,0,0,0,0,16ZM216,184H40a8,8,0,0,0,0,16H216a8,8,0,0,0,0-16Z"
+        />
+      </symbol>
+    </svg>
+
+    <a class="skip-link" href="#main">Skip to content</a>
+
+    <header class="site-header" data-header>
+      <div class="site-header__inner">
+        <a class="wordmark" href="#top">Sai Srinivas Constructions</a>
+        <nav class="site-nav" aria-label="Main">
+          <ul class="site-nav__list" data-nav>
+            <li><a href="#journey">Journey</a></li>
+            <li><a href="#services">Services</a></li>
+            <li><a href="#projects">Projects</a></li>
+            <li><a href="#contact">Contact</a></li>
+          </ul>
+        </nav>
+        <div class="site-header__actions">
+          <a class="btn btn--quiet btn--small" href="tel:+917337005866">
+            <svg class="icon" aria-hidden="true"><use href="#i-phone" /></svg>
+            <span>Call</span>
+          </a>
+          <a class="btn btn--primary btn--small" data-whatsapp href="https://wa.me/917337005866" target="_blank" rel="noopener">
+            <svg class="icon" aria-hidden="true"><use href="#i-whatsapp" /></svg>
+            <span>WhatsApp</span>
+          </a>
+        </div>
+        <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="mobile-menu" data-menu-toggle>
+          <svg class="icon" aria-hidden="true"><use href="#i-menu" /></svg>
+          <span>Menu</span>
+        </button>
+      </div>
+      <div class="mobile-menu" id="mobile-menu" data-mobile-menu hidden>
+        <nav aria-label="Main">
+          <ul class="mobile-menu__list">
+            <li><a href="#journey">Journey</a></li>
+            <li><a href="#services">Services</a></li>
+            <li><a href="#projects">Projects</a></li>
+            <li><a href="#contact">Contact</a></li>
+          </ul>
+        </nav>
+      </div>
+    </header>
+
+    <main id="main">
+      <!-- ================= HERO + BUILDING ANIMATION ================= -->
+      <section class="hero" id="top" aria-labelledby="hero-title" data-hero data-stage="1">
+        <div class="hero__pin" data-hero-pin>
+          <div class="hero__copy">
+            <div class="hero__intro">
+              <h1 class="hero__title" id="hero-title">Civil construction in Visakhapatnam, from the first drawing to the finished building.</h1>
+              <p class="hero__lede">
+                Sai Srinivas Constructions is run by Kota Srinivasa Rao. He worked at ESSAR, then as an enlisted contractor with the
+                Military Engineer Services (MES), and now builds under his own firm.
+              </p>
+              <div class="hero__actions">
+                <a class="btn btn--primary" href="tel:+917337005866">
+                  <svg class="icon" aria-hidden="true"><use href="#i-phone" /></svg>
+                  <span>Call +91 73370 05866</span>
+                </a>
+                <a class="btn btn--secondary" data-whatsapp href="https://wa.me/917337005866" target="_blank" rel="noopener">
+                  <svg class="icon" aria-hidden="true"><use href="#i-whatsapp" /></svg>
+                  <span>Chat on WhatsApp</span>
+                </a>
+              </div>
+            </div>
+
+            <div class="hero__stages">
+              <h2 class="hero__stages-title" id="stages-title">How a building goes up, in seven stages</h2>
+              <ol class="stages" aria-labelledby="stages-title" data-stages>
+                <li class="stage is-active" data-stage-item="1">
+                  <img class="stage__still" src="assets/stages/plan-1.webp" width="1200" height="900" loading="lazy" alt="Floor plan drawing of a house with rooms, doors, stairs and the column grid" />
+                  <h3 class="stage__name"><span class="stage__count">Plan 1<span class="visually-hidden">:</span></span> Floor plan</h3>
+                  <p class="stage__text">
+                    Every building starts as a plan: rooms, walls, doors and the column grid, drawn to fit the plot.
+                    <span class="stage__hint">Scroll to watch this one being built.</span>
+                  </p>
+                </li>
+                <li class="stage" data-stage-item="2">
+                  <img class="stage__still" src="assets/stages/plan-2.webp" width="1200" height="900" loading="lazy" alt="Line drawing of the finished house standing on its floor plan" />
+                  <h3 class="stage__name"><span class="stage__count">Plan 2<span class="visually-hidden">:</span></span> Line drawing</h3>
+                  <p class="stage__text">
+                    The plan becomes a full drawing of the building, so every floor, window and balcony is settled on paper before work starts on site.
+                  </p>
+                </li>
+                <li class="stage" data-stage-item="3">
+                  <img class="stage__still" src="assets/stages/plan-3.webp" width="1200" height="900" loading="lazy" alt="Plot marked out with lime lines, wooden pegs and string" />
+                  <h3 class="stage__name"><span class="stage__count">Plan 3<span class="visually-hidden">:</span></span> Site layout</h3>
+                  <p class="stage__text">
+                    On site, the drawing is marked out on the ground with pegs, string and lime lines, so each column lands exactly where the plan puts it.
+                  </p>
+                </li>
+                <li class="stage" data-stage-item="4">
+                  <img class="stage__still" src="assets/stages/plan-4.webp" width="1200" height="900" loading="lazy" alt="Excavated pits with concrete footings and column starters, earth heaped beside them" />
+                  <h3 class="stage__name"><span class="stage__count">Plan 4<span class="visually-hidden">:</span></span> Excavation and foundation</h3>
+                  <p class="stage__text">
+                    Pits are dug at every column position, footings are cast at the bottom, and the columns are started from them.
+                  </p>
+                </li>
+                <li class="stage" data-stage-item="5">
+                  <img class="stage__still" src="assets/stages/plan-5.webp" width="1200" height="900" loading="lazy" alt="Concrete pillars and beams of the ground floor on a finished plinth, with steel props" />
+                  <h3 class="stage__name"><span class="stage__count">Plan 5<span class="visually-hidden">:</span></span> Pillars and framing</h3>
+                  <p class="stage__text">
+                    The pits are filled back and the plinth is laid. Concrete pillars rise from it, and beams frame the first floor.
+                  </p>
+                </li>
+                <li class="stage" data-stage-item="6">
+                  <img class="stage__still" src="assets/stages/plan-6.webp" width="1200" height="900" loading="lazy" alt="Concrete frame of three floors with slabs cast and the stair room on the roof" />
+                  <h3 class="stage__name"><span class="stage__count">Plan 6<span class="visually-hidden">:</span></span> Slab casting</h3>
+                  <p class="stage__text">
+                    Slabs are cast one floor at a time, and the pillars for the next floor go up from each new slab.
+                  </p>
+                </li>
+                <li class="stage" data-stage-item="7">
+                  <img class="stage__still" src="assets/stages/plan-7.webp" width="1200" height="900" loading="lazy" alt="Finished three-storey house with balconies, compound wall and gate, hills and sea behind" />
+                  <h3 class="stage__name"><span class="stage__count">Plan 7<span class="visually-hidden">:</span></span> Finished building</h3>
+                  <p class="stage__text">
+                    Brick walls, plaster, paint, windows, wiring and plumbing turn the frame into a finished building, ready to hand over.
+                  </p>
+                </li>
+              </ol>
+              <p class="stage-note">The house in this animation is an illustration of the process, not one of our projects.</p>
+            </div>
+            <a class="hero__skip" href="#journey">
+              Skip the animation
+              <svg class="icon" aria-hidden="true"><use href="#i-down" /></svg>
+            </a>
+          </div>
+
+          <!-- impeccable-disable codex-grid-background -- graph paper under the blueprint canvas while the 3D drawing loads -->
+          <div class="hero__visual">
+            <p class="hero__note">Illustration of the process, not one of our projects</p>
+            <div class="hero__canvas-wrap" data-canvas-wrap aria-hidden="true">
+              <canvas class="hero__canvas" data-hero-canvas></canvas>
+            </div>
+          </div>
+
+          <div class="rail" data-rail>
+            <p class="rail__label" id="rail-label">Jump to a stage</p>
+            <div class="rail__steps" role="group" aria-labelledby="rail-label">
+              <div class="rail__track" aria-hidden="true"><div class="rail__fill" data-rail-fill></div></div>
+              <button class="rail__step is-active" type="button" data-step="1" aria-current="step" aria-label="Plan 1: Floor plan"><span class="rail__num" aria-hidden="true">1</span><span class="rail__name" aria-hidden="true">Floor plan</span></button>
+              <button class="rail__step" type="button" data-step="2" aria-label="Plan 2: Line drawing"><span class="rail__num" aria-hidden="true">2</span><span class="rail__name" aria-hidden="true">Line drawing</span></button>
+              <button class="rail__step" type="button" data-step="3" aria-label="Plan 3: Site layout"><span class="rail__num" aria-hidden="true">3</span><span class="rail__name" aria-hidden="true">Site layout</span></button>
+              <button class="rail__step" type="button" data-step="4" aria-label="Plan 4: Excavation and foundation"><span class="rail__num" aria-hidden="true">4</span><span class="rail__name" aria-hidden="true">Foundation</span></button>
+              <button class="rail__step" type="button" data-step="5" aria-label="Plan 5: Pillars and framing"><span class="rail__num" aria-hidden="true">5</span><span class="rail__name" aria-hidden="true">Pillars</span></button>
+              <button class="rail__step" type="button" data-step="6" aria-label="Plan 6: Slab casting"><span class="rail__num" aria-hidden="true">6</span><span class="rail__name" aria-hidden="true">Slabs</span></button>
+              <button class="rail__step" type="button" data-step="7" aria-label="Plan 7: Finished building"><span class="rail__num" aria-hidden="true">7</span><span class="rail__name" aria-hidden="true">Finished</span></button>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ================= CAREER JOURNEY ================= -->
+      <section class="section journey" id="journey" aria-labelledby="journey-title">
+        <div class="wrap">
+          <div class="journey__intro">
+            <figure class="journey__portrait">
+              <div class="ph-photo" style="--ratio: 4 / 5">
+                <span class="ph-photo__label">Photo needed: Kota Srinivasa Rao</span>
+              </div>
+            </figure>
+            <div class="journey__text">
+              <h2 class="section-title" id="journey-title">From ESSAR to MES to his own firm</h2>
+              <p class="lead">Kota Srinivasa Rao's experience comes from three stages of work.</p>
+              <p>
+                <span class="ph">[A few lines in his own words: how he started in construction and what he checks on every site.]</span>
+              </p>
+            </div>
+          </div>
+
+          <ol class="timeline">
+            <li class="timeline__item">
+              <div class="timeline__marker" aria-hidden="true"><span>1</span></div>
+              <div class="timeline__body">
+                <h3 class="timeline__title">ESSAR</h3>
+                <p class="timeline__years"><span class="ph">[Years]</span></p>
+                <p>Worked at ESSAR.</p>
+                <p><span class="ph">[His role there and the kind of work he did.]</span></p>
+              </div>
+              <div class="ph-photo timeline__photo" style="--ratio: 3 / 2">
+                <span class="ph-photo__label">Photo needed (optional): from his years at ESSAR</span>
+              </div>
+            </li>
+            <li class="timeline__item">
+              <div class="timeline__marker" aria-hidden="true"><span>2</span></div>
+              <div class="timeline__body">
+                <h3 class="timeline__title">Military Engineer Services (MES)</h3>
+                <p class="timeline__years"><span class="ph">[Years]</span></p>
+                <p>
+                  Enlisted contractor with the Military Engineer Services, which builds and maintains works for India's armed forces. A
+                  contractor has to be enlisted with MES before taking on its works.
+                </p>
+                <p><span class="ph">[Types of works he carried out for MES.]</span></p>
+              </div>
+              <div class="ph-photo timeline__photo" style="--ratio: 3 / 2">
+                <span class="ph-photo__label">Photo needed: MES enlistment certificate</span>
+              </div>
+            </li>
+            <li class="timeline__item timeline__item--now">
+              <div class="timeline__marker" aria-hidden="true"><span>3</span></div>
+              <div class="timeline__body">
+                <h3 class="timeline__title">Sai Srinivas Constructions</h3>
+                <p class="timeline__years">Since <span class="ph">[year]</span>, and today</p>
+                <p>His own firm, executing private construction works independently in Visakhapatnam: civil, electrical and mechanical.</p>
+              </div>
+              <div class="ph-photo timeline__photo" style="--ratio: 3 / 2">
+                <span class="ph-photo__label">Photo needed: Kota Srinivasa Rao on one of his sites</span>
+              </div>
+            </li>
+          </ol>
+        </div>
+      </section>
+
+      <!-- ================= SERVICES ================= -->
+      <section class="section services" id="services" aria-labelledby="services-title">
+        <div class="wrap">
+          <div class="section-head">
+            <h2 class="section-title" id="services-title">Civil, electrical and mechanical works</h2>
+            <p class="lead">
+              Sai Srinivas Constructions takes on all three, so the building and the services that run through it can be handled by one
+              contractor.
+            </p>
+          </div>
+
+          <ul class="service-list">
+            <li class="service">
+              <div class="service__head">
+                <svg class="service__drawing" viewBox="0 0 160 96" aria-hidden="true">
+                  <path d="M8 50H152" />
+                  <path d="M14 58l8-8M26 58l8-8M38 58l8-8M110 58l8-8M122 58l8-8M134 58l8-8" class="thin" />
+                  <rect x="70" y="10" width="20" height="62" />
+                  <rect x="46" y="72" width="68" height="14" />
+                  <path d="M75 14V82M85 14V82M52 81H108" class="thin dashed" />
+                </svg>
+                <h3 class="service__name">Civil works</h3>
+              </div>
+              <div class="service__body">
+                <p class="service__summary">The structure itself and the work around it.</p>
+                <ul class="service__examples">
+                  <li><span class="ph">Building construction</span></li>
+                  <li><span class="ph">Foundations and RCC frames</span></li>
+                  <li><span class="ph">Roads and drains</span></li>
+                  <li><span class="ph">Renovations and extensions</span></li>
+                </ul>
+              </div>
+            </li>
+            <li class="service">
+              <div class="service__head">
+                <svg class="service__drawing" viewBox="0 0 160 96" aria-hidden="true">
+                  <path d="M8 48H46" />
+                  <circle cx="49" cy="48" r="3" />
+                  <path d="M51 46L68 34" />
+                  <circle cx="71" cy="48" r="3" />
+                  <path d="M74 48H106" />
+                  <circle cx="118" cy="48" r="12" />
+                  <path d="M110 40L126 56M126 40L110 56" class="thin" />
+                  <path d="M130 48H146V64M138 64H154M141 69H151M144 74H148" />
+                </svg>
+                <h3 class="service__name">Electrical works</h3>
+              </div>
+              <div class="service__body">
+                <p class="service__summary">Power and lighting in and around the building.</p>
+                <ul class="service__examples">
+                  <li><span class="ph">Internal and external wiring</span></li>
+                  <li><span class="ph">Distribution panels</span></li>
+                  <li><span class="ph">Lighting</span></li>
+                  <li><span class="ph">Earthing</span></li>
+                </ul>
+              </div>
+            </li>
+            <li class="service">
+              <div class="service__head">
+                <svg class="service__drawing" viewBox="0 0 160 96" aria-hidden="true">
+                  <rect x="8" y="22" width="30" height="36" />
+                  <path d="M8 34H38" class="thin dashed" />
+                  <path d="M38 50H60" />
+                  <path d="M60 43L76 57V43L60 57Z" />
+                  <path d="M68 50V36M62 36H74" class="thin" />
+                  <path d="M76 50H102" />
+                  <circle cx="114" cy="50" r="12" />
+                  <path d="M108 43L122 50L108 57Z" class="thin" />
+                  <path d="M126 50H148V18M143 24L148 17L153 24" />
+                </svg>
+                <h3 class="service__name">Mechanical works</h3>
+              </div>
+              <div class="service__body">
+                <p class="service__summary">Water, pumps and the pipework that carries it.</p>
+                <ul class="service__examples">
+                  <li><span class="ph">Plumbing and water supply</span></li>
+                  <li><span class="ph">Pumps and motors</span></li>
+                  <li><span class="ph">Fire-fighting lines</span></li>
+                  <li><span class="ph">Fabrication</span></li>
+                </ul>
+              </div>
+            </li>
+          </ul>
+          <p class="note">Highlighted examples are suggestions until they are confirmed.</p>
+        </div>
+      </section>
+
+      <!-- ================= PROJECTS ================= -->
+      <section class="section projects" id="projects" aria-labelledby="projects-title">
+        <div class="wrap">
+          <div class="section-head section-head--split">
+            <div>
+              <h2 class="section-title" id="projects-title">Projects</h2>
+              <p class="lead" data-projects-lead>Completed works by Sai Srinivas Constructions. Open a project to see its photos and full details.</p>
+            </div>
+            <div class="projects__controls">
+              <div class="segmented" role="group" aria-label="Project status" data-status-switch hidden>
+                <button type="button" class="segmented__btn" data-status="completed" aria-pressed="true">Completed</button>
+                <button type="button" class="segmented__btn" data-status="ongoing" aria-pressed="false">Ongoing</button>
+              </div>
+              <div class="filters" role="group" aria-label="Filter projects by type of work" data-filters>
+                <button type="button" class="chip" data-filter="all" aria-pressed="true">All</button>
+                <button type="button" class="chip" data-filter="Civil" aria-pressed="false">Civil</button>
+                <button type="button" class="chip" data-filter="Electrical" aria-pressed="false">Electrical</button>
+                <button type="button" class="chip" data-filter="Mechanical" aria-pressed="false">Mechanical</button>
+              </div>
+            </div>
+          </div>
+
+          <ul class="project-list" data-project-list aria-live="polite"></ul>
+          <div class="empty" data-empty hidden>
+            <p>No projects in this category yet.</p>
+            <button type="button" class="btn btn--secondary btn--small" data-show-all>Show all projects</button>
+          </div>
+          <noscript><p class="note">Turn on JavaScript to see the list of projects.</p></noscript>
+
+          <div class="photos">
+            <div class="photos__head">
+              <h3 class="photos__title">Site photos</h3>
+              <p>Pictures from the sites, with the project each one belongs to.</p>
+            </div>
+            <ul class="photo-grid" data-photo-grid></ul>
+          </div>
+        </div>
+      </section>
+
+      <!-- ================= CONTACT ================= -->
+      <section class="section contact" id="contact" aria-labelledby="contact-title">
+        <div class="wrap contact__grid">
+          <div class="contact__direct">
+            <h2 class="section-title" id="contact-title">Talk to Kota Srinivasa Rao about your work</h2>
+            <p class="lead">
+              Call or send a WhatsApp message to discuss a plot, a building or a repair. You can also fill in the form and send it on
+              WhatsApp.
+            </p>
+            <a class="contact__phone" href="tel:+917337005866">+91 73370 05866</a>
+            <div class="contact__buttons">
+              <a class="btn btn--primary" data-whatsapp href="https://wa.me/917337005866" target="_blank" rel="noopener">
+                <svg class="icon" aria-hidden="true"><use href="#i-whatsapp" /></svg>
+                <span>Chat on WhatsApp</span>
+              </a>
+              <a class="btn btn--on-dark" href="mailto:kotasri07@gmail.com?subject=Enquiry%20from%20the%20website">
+                <svg class="icon" aria-hidden="true"><use href="#i-mail" /></svg>
+                <span>kotasri07@gmail.com</span>
+              </a>
+            </div>
+            <p class="contact__place">
+              <svg class="icon" aria-hidden="true"><use href="#i-pin" /></svg>
+              <span>Visakhapatnam, Andhra Pradesh<br /><span class="ph">[Office address]</span></span>
+            </p>
+          </div>
+
+          <form class="enquiry" data-enquiry novalidate>
+            <h3 class="enquiry__title">Send an enquiry on WhatsApp</h3>
+            <div class="field">
+              <label for="f-name">Your name</label>
+              <input id="f-name" name="name" type="text" autocomplete="name" required aria-describedby="f-name-error" />
+              <p class="field__error" id="f-name-error" hidden>Enter your name.</p>
+            </div>
+            <div class="field">
+              <label for="f-phone">Phone number</label>
+              <input id="f-phone" name="phone" type="tel" inputmode="tel" autocomplete="tel" required aria-describedby="f-phone-hint f-phone-error" />
+              <p class="field__hint" id="f-phone-hint">10-digit mobile number</p>
+              <p class="field__error" id="f-phone-error" hidden>Enter a 10-digit mobile number.</p>
+            </div>
+            <div class="field">
+              <label for="f-place">Where is the site?</label>
+              <input id="f-place" name="place" type="text" aria-describedby="f-place-hint" />
+              <p class="field__hint" id="f-place-hint">Area or locality in Visakhapatnam</p>
+            </div>
+            <div class="field">
+              <label for="f-type">Type of work</label>
+              <select id="f-type" name="type">
+                <option>Civil works</option>
+                <option>Electrical works</option>
+                <option>Mechanical works</option>
+                <option>More than one</option>
+                <option selected>Not sure yet</option>
+              </select>
+            </div>
+            <div class="field">
+              <label for="f-message">About the work <span class="field__optional">(optional)</span></label>
+              <textarea id="f-message" name="message" rows="4"></textarea>
+            </div>
+            <button class="btn btn--primary btn--wide" type="submit">
+              <svg class="icon" aria-hidden="true"><use href="#i-whatsapp" /></svg>
+              <span>Send on WhatsApp</span>
+            </button>
+            <p class="enquiry__note">This opens WhatsApp with your message filled in. Nothing is sent until you press send there.</p>
+          </form>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="wrap site-footer__inner">
+        <div>
+          <p class="site-footer__name">Sai Srinivas Constructions</p>
+          <p>Civil, electrical and mechanical works in Visakhapatnam, Andhra Pradesh.</p>
+        </div>
+        <ul class="site-footer__links">
+          <li><a href="tel:+917337005866">+91 73370 05866</a></li>
+          <li><a data-whatsapp href="https://wa.me/917337005866" target="_blank" rel="noopener">WhatsApp</a></li>
+          <li><a href="mailto:kotasri07@gmail.com">kotasri07@gmail.com</a></li>
+        </ul>
+        <p class="site-footer__legal">&copy; <span data-year>2026</span> Sai Srinivas Constructions</p>
+      </div>
+    </footer>
+
+    <div class="action-bar" aria-label="Contact">
+      <a class="btn btn--on-dark" href="tel:+917337005866">
+        <svg class="icon" aria-hidden="true"><use href="#i-phone" /></svg>
+        <span>Call</span>
+      </a>
+      <a class="btn btn--primary" data-whatsapp href="https://wa.me/917337005866" target="_blank" rel="noopener">
+        <svg class="icon" aria-hidden="true"><use href="#i-whatsapp" /></svg>
+        <span>WhatsApp</span>
+      </a>
+    </div>
+
+    <!-- Project details -->
+    <dialog class="dialog project-dialog" data-project-dialog aria-labelledby="pd-title">
+      <div class="dialog__panel">
+        <div class="dialog__head">
+          <h2 class="dialog__title" id="pd-title" data-pd-title></h2>
+          <button class="icon-btn" type="button" data-close aria-label="Close">
+            <svg class="icon" aria-hidden="true"><use href="#i-close" /></svg>
+          </button>
+        </div>
+        <div class="pd" data-pd-body></div>
+      </div>
+    </dialog>
+
+    <!-- Photo viewer -->
+    <dialog class="dialog lightbox" data-lightbox aria-label="Photo">
+      <div class="lightbox__panel">
+        <button class="icon-btn lightbox__close" type="button" data-close aria-label="Close">
+          <svg class="icon" aria-hidden="true"><use href="#i-close" /></svg>
+        </button>
+        <figure class="lightbox__figure">
+          <figcaption data-lb-caption></figcaption>
+        </figure>
+        <button class="icon-btn lightbox__prev" type="button" data-lb-prev aria-label="Previous photo">
+          <svg class="icon" aria-hidden="true"><use href="#i-left" /></svg>
+        </button>
+        <button class="icon-btn lightbox__next" type="button" data-lb-next aria-label="Next photo">
+          <svg class="icon" aria-hidden="true"><use href="#i-right" /></svg>
+        </button>
+      </div>
+    </dialog>
+
+    <script src="vendor/gsap/gsap.min.js" defer></script>
+    <script src="vendor/gsap/ScrollTrigger.min.js" defer></script>
+    <script src="vendor/gsap/Flip.min.js" defer></script>
+    <script src="data/projects.js" defer></script>
+    <script type="module" src="js/main.js"></script>
+  </body>
+</html>

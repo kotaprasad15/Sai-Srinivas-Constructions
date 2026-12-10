@@ -1,0 +1,2 @@
+GSAP is distributed under the GreenSock Standard "No Charge" License.
+https://gsap.com/standard-license

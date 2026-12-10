@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <title>Hero scene stills (development tool)</title>
+    <meta name="robots" content="noindex" />
+    <style>
+      @font-face {
+        font-family: 'Anek Latin';
+        src: url('../fonts/anek-latin-variable.woff2') format('woff2');
+        font-weight: 100 800;
+        font-stretch: 75% 125%;
+      }
+      html,
+      body {
+        margin: 0;
+        background: #ebedea;
+      }
+      canvas {
+        display: block;
+        width: var(--w, 1200px);
+        height: var(--h, 900px);
+      }
+    </style>
+    <script type="importmap">
+      {
+        "imports": {
+          "three": "../vendor/three/three.module.min.js",
+          "three/addons/": "../vendor/three/addons/"
+        }
+      }
+    </script>
+  </head>
+  <body>
+    <canvas id="c"></canvas>
+    <script type="module">
+      // Renders the hero scene at a chosen stage. Used by tools/render-stills.mjs
+      // to make the still pictures shown when motion is reduced or WebGL is missing.
+      import { createHeroScene } from '../js/hero-scene.js';
+      const q = new URLSearchParams(location.search);
+      const w = Number(q.get('w')) || 1200;
+      const h = Number(q.get('h')) || 900;
+      document.documentElement.style.setProperty('--w', `${w}px`);
+      document.documentElement.style.setProperty('--h', `${h}px`);
+      const canvas = document.getElementById('c');
+      const scene = await createHeroScene(canvas, {
+        preserveDrawingBuffer: true,
+        opaqueBackground: true,
+        maxPixelRatio: Number(q.get('dpr')) || 1,
+      });
+      scene.resize();
+      window.renderAt = (t, intro = 1) => {
+        scene.setIntro(intro);
+        scene.setProgress(t);
+        scene.renderNow();
+        return true;
+      };
+      window.exportImage = (type = 'image/webp', quality = 0.86) => canvas.toDataURL(type, quality);
+      window.sceneReady = true;
+    </script>
+  </body>
+</html>
