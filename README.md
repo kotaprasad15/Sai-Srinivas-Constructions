@@ -5,9 +5,10 @@ It shows his career (ESSAR, then MES, then his own firm), the three kinds of wor
 electrical and mechanical), the projects with their photos, and ways to call or send a
 WhatsApp message.
 
-At the top of the page, a house is drawn and built in seven stages as the visitor scrolls,
-from Plan 1 (floor plan) to Plan 7 (finished building). The house is an illustration of the
-process, and the page says so. It is not one of the firm's projects.
+At the top of the page, a factory is drawn and built in seven stages as the visitor scrolls,
+from Plan 1 (layout plan) to Plan 7 (finished building): a steel-framed shed with a two-storey
+concrete office, because most of the firm's projects are industrial. The factory is an
+illustration of the process, and the page says so. It is not one of the firm's projects.
 
 The site is plain HTML, CSS and JavaScript. There is no build step: upload the folder as it is
 to any web host.
@@ -43,7 +44,7 @@ grey box that says "Photo needed". In the files, placeholder text is written in
 
 ### Add a project
 
-1. Put its photos in a new folder, for example `photos/projects/ramnagar-house/`.
+1. Put its photos in a new folder, for example `photos/projects/autonagar-shed/`.
    JPG or WebP files about 1600 pixels wide and under 400 KB each load quickly.
 2. In `data/projects.js`, copy a sample entry and fill in the real details. Give it its own
    `id`, delete the `placeholder: true` line, and list the photos. The first photo is the one
@@ -86,7 +87,21 @@ For the portrait, replace the box inside `<figure class="journey__portrait">` wi
 - Once the site has a domain, change the `og:image` line in `index.html` to the full address,
   for example `https://example.com/assets/og-image.jpg`. This picture is shown when the link is
   shared on WhatsApp or Facebook.
-- The site has no logo or favicon yet. Add them if the firm has a logo.
+
+## Logo
+
+The logo files are in `assets/logo/`. On the website the logo is shown in the site's colours
+(yellow and off-white on dark steel grey); its shapes are exactly as supplied.
+
+| File | Used for |
+|---|---|
+| `logo-tile.svg` | The logo on its dark tile, in the header |
+| `logo-mark.svg` | The logo without a background, in the footer |
+| `favicon.svg`, `favicon-32.png`, and `favicon.ico` in the main folder | The icon in the browser tab |
+| `apple-touch-icon.png` | The icon when the site is saved to a phone's home screen |
+| `logo-512.png` | A large picture of the logo, for social media profiles |
+| `logo-original-colours.svg` | The logo as a drawing in its original orange and white on black. It stays sharp at any size, so use it for printing, signboards and letterheads |
+| `logo-original.png` | The picture of the logo as it was supplied |
 
 ## How it is built
 
@@ -95,7 +110,7 @@ For the portrait, replace the box inside `<figure class="journey__portrait">` wi
 | Page structure and text | `index.html` |
 | Styles (fonts, colours, layout for computer and phone) | `css/styles.css` |
 | Scroll animation, project list, photo viewer, enquiry form | `js/main.js` |
-| The 3D house and its seven stages ([Three.js](https://threejs.org)) | `js/hero-scene.js` |
+| The 3D factory and its seven stages ([Three.js](https://threejs.org)) | `js/hero-scene.js` |
 | Scroll animation library ([GSAP](https://gsap.com), with ScrollTrigger and Flip) | `vendor/gsap/` |
 | 3D library | `vendor/three/` |
 | Fonts (Anek Latin, Source Serif 4) | `fonts/` |

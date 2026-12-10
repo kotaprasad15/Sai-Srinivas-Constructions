@@ -315,6 +315,7 @@ html {
 .wordmark {
   display: inline-flex;
   align-items: center;
+  gap: 10px;
   min-height: 44px;
   margin-right: auto;
   font-family: var(--font-display);
@@ -700,6 +701,10 @@ html {
 .hero__canvas-wrap {
   position: absolute;
   inset: 0;
+  /* centre of the unfaded area, as a share of half the width / height from the middle
+     (right and up are positive); the 3D scene centres the building there */
+  --scene-centre-x: 0.04;
+  --scene-centre-y: 0.04;
   -webkit-mask-image: linear-gradient(to right, transparent 0, #000 7%, #000 97%, transparent 100%),
     linear-gradient(to bottom, transparent 0, #000 4%, #000 92%, transparent 100%);
   -webkit-mask-composite: source-in;
@@ -889,6 +894,8 @@ html {
     top: 21px;
   }
   .hero__canvas-wrap {
+    --scene-centre-x: 0;
+    --scene-centre-y: 0.02;
     -webkit-mask-image: linear-gradient(to bottom, transparent 0, #000 6%, #000 92%, transparent 100%);
     mask-image: linear-gradient(to bottom, transparent 0, #000 6%, #000 92%, transparent 100%);
   }
@@ -1480,8 +1487,16 @@ img.timeline__photo {
   gap: 20px 40px;
   align-items: start;
 }
+.wordmark__logo {
+  width: 40px;
+  height: 40px;
+  flex: none;
+}
 .site-footer__name {
-  margin: 0 0 4px;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin: 0 0 8px;
   font-family: var(--font-display);
   font-stretch: 75%;
   font-weight: 700;
@@ -1495,6 +1510,11 @@ img.timeline__photo {
   display: flex;
   flex-wrap: wrap;
   gap: 4px 20px;
+}
+.site-footer__logo {
+  width: 35px;
+  height: 40px;
+  flex: none;
 }
 .site-footer a {
   color: var(--on-dark);

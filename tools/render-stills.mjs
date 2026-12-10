@@ -25,9 +25,10 @@ fs.mkdirSync(path.join(outDir, 'stages'), { recursive: true });
 
 const browser = await chromium.launch({ args: ['--use-angle=swiftshader', '--enable-unsafe-swiftshader', '--ignore-gpu-blocklist'] });
 
-async function render({ w, h, ts, save }) {
+async function render({ w, h, ts, save, views }) {
   const page = await browser.newPage({ viewport: { width: w, height: h }, deviceScaleFactor: 1 });
-  await page.goto(`${base}/tools/stills.html?w=${w}&h=${h}`);
+  const extra = views ? `&views=${encodeURIComponent(JSON.stringify(views))}` : '';
+  await page.goto(`${base}/tools/stills.html?w=${w}&h=${h}${extra}`);
   await page.waitForFunction(() => window.sceneReady === true, null, { timeout: 60000 });
   for (const t of ts) {
     await page.evaluate((t) => window.renderAt(t, 1), t);
@@ -46,11 +47,13 @@ await render({
   ts: [0, 1, 2, 3, 4, 5, 6],
   save: (t) => ({ type: 'image/webp', quality: 0.82, file: path.join(outDir, 'stages', `plan-${t + 1}.webp`) }),
 });
-// Link preview (WhatsApp, Facebook…): the finished building
+// Link preview (WhatsApp, Facebook…): the finished building, framed closer than on
+// the page because the picture is wide and only needs the building and the truck
 await render({
   w: 1200,
   h: 630,
   ts: [6],
+  views: { 6: { h: 20.5 } },
   save: () => ({ type: 'image/jpeg', quality: 0.86, file: path.join(outDir, 'og-image.jpg') }),
 });
 

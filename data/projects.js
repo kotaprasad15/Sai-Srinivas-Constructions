@@ -2,7 +2,7 @@
   Projects and site photos for the website.
 
   HOW TO ADD A PROJECT
-  1. Make a folder for its photos, for example: photos/projects/ramnagar-house/
+  1. Make a folder for its photos, for example: photos/projects/autonagar-shed/
   2. Copy one of the entries below, fill in the real details and remove `placeholder: true`.
   3. List its photos in `photos` (the first photo is the one shown in the list).
   4. Delete the sample entries once real projects are in.

@@ -47,6 +47,7 @@
         preserveDrawingBuffer: true,
         opaqueBackground: true,
         maxPixelRatio: Number(q.get('dpr')) || 1,
+        views: q.get('views') ? JSON.parse(q.get('views')) : undefined,
       });
       scene.resize();
       window.renderAt = (t, intro = 1) => {
