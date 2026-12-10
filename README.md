@@ -84,8 +84,9 @@ For the portrait, replace the box inside `<figure class="journey__portrait">` wi
 
 ### Before going live
 
-- Once the site has a domain, change the `og:image` line in `index.html` to the full address,
-  for example `https://example.com/assets/og-image.jpg`. This picture is shown when the link is
+- The site is live at https://saisrinivasconstructions.vercel.app (Vercel, deployed from the
+  `main` branch). If it moves to its own domain, change the `canonical`, `og:url` and `og:image`
+  lines in `index.html` to the new address. The `og:image` picture is shown when the link is
   shared on WhatsApp or Facebook.
 
 ## Logo
