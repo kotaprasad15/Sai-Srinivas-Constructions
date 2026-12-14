@@ -918,16 +918,12 @@ html {
 .journey__portrait {
   margin: 0;
 }
-.journey__portrait img,
-img.timeline__photo {
+.journey__portrait img {
   width: 100%;
   aspect-ratio: 4 / 5;
   object-fit: cover;
   border-radius: var(--radius);
   background: var(--plaster-deep);
-}
-img.timeline__photo {
-  aspect-ratio: 3 / 2;
 }
 .journey__text .lead {
   margin-bottom: 1em;
@@ -994,9 +990,6 @@ img.timeline__photo {
 }
 .timeline__body p:not(.timeline__years) {
   max-width: 40ch;
-}
-.timeline__photo {
-  margin-top: auto;
 }
 @media (max-width: 859px) {
   .journey__intro {

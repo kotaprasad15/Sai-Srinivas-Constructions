@@ -35,8 +35,8 @@ grey box that says "Photo needed". In the files, placeholder text is written in
 | Journey | Portrait of Kota Srinivasa Rao | `index.html` |
 | Journey | A few lines in his own words | `index.html` |
 | Journey | Years and role at ESSAR | `index.html` |
-| Journey | Years at MES, the kinds of works, and a photo of the enlistment certificate | `index.html` |
-| Journey | The year the firm started, and a photo on one of his sites | `index.html` |
+| Journey | Years at MES and the kinds of works | `index.html` |
+| Journey | The year the firm started | `index.html` |
 | Services | Confirm or change the example lists under civil, electrical and mechanical works | `index.html` |
 | Projects | Real projects and their photos (the three entries there now are samples) | `data/projects.js` |
 | Site photos | Photos for the site photo grid | `data/projects.js` |
@@ -63,23 +63,9 @@ Ongoing projects stay hidden while `showOngoing` is `false` in `data/projects.js
 - `stage`: a number from 1 to 7, using the same stages as the animation
 - `expected`: the expected handover date
 
-### Journey photos
+### Portrait
 
-Put the photos in `photos/journey/`. In `index.html`, find the box that says
-"Photo needed" in the career journey section and replace it with an image. For example, this
-box:
-
-```html
-<div class="ph-photo timeline__photo" style="--ratio: 3 / 2">…</div>
-```
-
-becomes:
-
-```html
-<img class="timeline__photo" src="photos/journey/mes-certificate.jpg" alt="MES enlistment certificate" />
-```
-
-For the portrait, replace the box inside `<figure class="journey__portrait">` with
+Put the photo in `photos/journey/`. In `index.html`, replace the box inside `<figure class="journey__portrait">` with
 `<img src="photos/journey/portrait.jpg" alt="Kota Srinivasa Rao" />`.
 
 ### Before going live
