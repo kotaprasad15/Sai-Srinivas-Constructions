@@ -37,28 +37,26 @@ grey box that says "Photo needed". In the files, placeholder text is written in
 | Journey | Years at MES and the kinds of works | `index.html` |
 | Journey | The year the firm started | `index.html` |
 | Services | Confirm or change the example list under civil works | `index.html` |
-| Projects | Real projects and their photos (the three entries there now are samples) | `data/projects.js` |
-| Site photos | Photos for the site photo grid | `data/projects.js` |
+| Projects | Completed projects and their photos (only the ongoing lime plant is there now) | `data/projects.js` |
 | Contact | Office address | `index.html` |
 
 ### Add a project
 
 1. Put its photos in a new folder, for example `photos/projects/autonagar-shed/`.
    JPG or WebP files about 1600 pixels wide and under 400 KB each load quickly.
-2. In `data/projects.js`, copy a sample entry and fill in the real details. Give it its own
-   `id`, delete the `placeholder: true` line, and list the photos. The first photo is the one
-   shown in the project list.
-3. Delete the sample entries once the real projects are in.
+2. In `data/projects.js`, copy the lime plant entry, give it its own `id` and fill in the
+   real details. List the photos; the first one is shown in the project list. For a finished
+   project, set `status: 'completed'` and add the `year`.
 
 For before and after pictures, fill in `before` and `after`. The details window then shows a
 slider that compares the two.
 
 ### Ongoing projects
 
-Ongoing projects stay hidden while `showOngoing` is `false` in `data/projects.js`. When it is
-`true`, the Projects section shows a Completed / Ongoing switch. For an ongoing project, set:
+Ongoing projects show while `showOngoing` is `true` in `data/projects.js`. When there are both
+completed and ongoing projects, the Projects section shows a Completed / Ongoing switch. For an
+ongoing project, set `status: 'ongoing'` and, if known:
 
-- `status: 'ongoing'`
 - `stage`: a number from 1 to 7, using the same stages as the animation
 - `expected`: the expected handover date
 

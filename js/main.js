@@ -190,10 +190,12 @@ async function initHero() {
    ===================================================================== */
 const list = $('[data-project-list]');
 const emptyState = $('[data-empty]');
-let statusFilter = 'completed';
 let serviceFilter = 'all';
 
 const projects = (SITE.projects || []).filter((p) => SITE.showOngoing || p.status !== 'ongoing');
+const hasOngoing = projects.some((p) => p.status === 'ongoing');
+const hasCompleted = projects.some((p) => p.status !== 'ongoing');
+let statusFilter = hasCompleted ? 'completed' : 'ongoing';
 
 function photoOrPlaceholder(photo, label, ratio = '4 / 3') {
   if (photo && photo.src) {
@@ -214,8 +216,10 @@ function factsFor(p) {
   const done = p.status !== 'ongoing';
   return [
     ['Location', p.location],
+    ['Client', p.client],
     ['Work', (p.services || []).join(', ')],
     [done ? 'Completed' : 'Expected handover', done ? p.year : p.expected],
+    ['Capacity', p.capacity],
     ['Size', p.size],
     ['Type', p.type],
   ].filter(([, v]) => v);
@@ -279,7 +283,12 @@ $('[data-show-all]').addEventListener('click', () => {
   $$('[data-filter]').forEach((x) => x.setAttribute('aria-pressed', String(x.dataset.filter === 'all')));
   applyFilters();
 });
-if (SITE.showOngoing) {
+if (hasOngoing && !hasCompleted) {
+  $('[data-projects-lead]').textContent =
+    'Ongoing work by Sai Srinivas Constructions. Open the project to see its photos and full details.';
+}
+// The Completed / Ongoing switch is only useful when there are projects of both kinds.
+if (hasOngoing && hasCompleted) {
   const sw = $('[data-status-switch]');
   sw.hidden = false;
   $('[data-projects-lead]').textContent =
