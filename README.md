@@ -1,9 +1,8 @@
 # Sai Srinivas Constructions website
 
 One-page website for Sai Srinivas Constructions, Visakhapatnam, run by Kota Srinivasa Rao.
-It shows his career (ESSAR, then MES, then his own firm), the three kinds of work (civil,
-electrical and mechanical), the projects with their photos, and ways to call or send a
-WhatsApp message.
+It shows his career (ESSAR, then MES, then his own firm), the firm's civil works, the
+projects with their photos, and ways to call or send a WhatsApp message.
 
 At the top of the page, a factory is drawn and built in seven stages as the visitor scrolls,
 from Plan 1 (layout plan) to Plan 7 (finished building): a steel-framed shed with a two-storey
@@ -37,7 +36,7 @@ grey box that says "Photo needed". In the files, placeholder text is written in
 | Journey | Years and role at ESSAR | `index.html` |
 | Journey | Years at MES and the kinds of works | `index.html` |
 | Journey | The year the firm started | `index.html` |
-| Services | Confirm or change the example lists under civil, electrical and mechanical works | `index.html` |
+| Services | Confirm or change the example list under civil works | `index.html` |
 | Projects | Real projects and their photos (the three entries there now are samples) | `data/projects.js` |
 | Site photos | Photos for the site photo grid | `data/projects.js` |
 | Contact | Office address | `index.html` |

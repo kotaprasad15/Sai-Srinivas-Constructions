@@ -471,7 +471,6 @@ form.addEventListener('submit', (e) => {
   const name = form.elements.name;
   const phone = form.elements.phone;
   const place = form.elements.place.value.trim();
-  const type = form.elements.type.value;
   const message = form.elements.message.value.trim();
   const problems = [];
   if (!name.value.trim()) {
@@ -490,7 +489,6 @@ form.addEventListener('submit', (e) => {
     `Hello, my name is ${name.value.trim()}.`,
     `Phone: ${phone.value.trim()}`,
     place ? `Site: ${place}` : '',
-    `Work: ${type}`,
     message ? `About the work: ${message}` : '',
   ].filter(Boolean);
   window.open(waLink(lines.join('\n')), '_blank', 'noopener');
