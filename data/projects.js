@@ -39,6 +39,7 @@ window.SITE = {
         { src: 'photos/projects/lime-plant/footings.jpg', alt: 'Footings and column steel in a pit cut into rock' },
         { src: 'photos/projects/lime-plant/pedestals.jpg', alt: 'Concrete pedestals with anchor bolts, ready for steel columns' },
         { src: 'photos/projects/lime-plant/rcc-frame.jpg', alt: 'Multi-level RCC frame beside the kiln support' },
+        { src: 'photos/projects/lime-plant/kiln-support-from-above.jpg', alt: 'Kiln support seen from above before the kiln went on, with the steel access tower going up beside it' },
         { src: 'photos/projects/lime-plant/kiln-support.jpg', alt: 'Large concrete columns carrying the slab under the kiln' },
         { src: 'photos/projects/lime-plant/concrete-frame.jpg', alt: 'Concrete frame with new column steel rising in front' },
         { src: 'photos/projects/lime-plant/steel-columns.jpg', alt: 'Braced steel columns standing on their pedestals' },
@@ -52,7 +53,7 @@ window.SITE = {
     { src: 'photos/projects/lime-plant/pedestals.jpg', alt: 'Concrete pedestals with anchor bolts, ready for steel columns', project: '400 TPD Lime Plant' },
     { src: 'photos/projects/lime-plant/footings.jpg', alt: 'Footings and column steel in a pit cut into rock', project: '400 TPD Lime Plant' },
     { src: 'photos/projects/lime-plant/rcc-frame.jpg', alt: 'Multi-level RCC frame beside the kiln support', project: '400 TPD Lime Plant' },
-    { src: 'photos/projects/lime-plant/kiln-support.jpg', alt: 'Large concrete columns carrying the slab under the kiln', project: '400 TPD Lime Plant' },
+    { src: 'photos/projects/lime-plant/kiln-support-from-above.jpg', alt: 'Kiln support seen from above before the kiln went on, with the steel access tower going up beside it', project: '400 TPD Lime Plant' },
     { src: 'photos/projects/lime-plant/steel-columns.jpg', alt: 'Braced steel columns standing on their pedestals', project: '400 TPD Lime Plant' },
   ],
 };
